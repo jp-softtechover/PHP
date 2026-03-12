@@ -1,0 +1,44 @@
+body{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    font-family:century gothic;
+    background-color: black;
+    color:aqua;
+}
+h1{
+    color:white;
+    text-align: center;
+}
+form{
+    margin:50px;
+    width:20%;
+    border:2px solid white;
+    border-radius: 20px;
+    padding:50px;
+    background-color: grey;
+}
+form:hover{
+    transform: translateY(-30px);
+    transition:1s;
+}
+input{
+    border-radius: 10px;
+    border:1px solid rgb(255, 255, 255);
+    background-color: black;
+    color: white;
+}
+textarea{
+    border-radius: 10px;
+    border:1px solid white;
+    background-color: black;
+    color: white;
+    width:90%;
+}
+.btn{
+    color: aqua;
+    font-size:1.6vw;
+    padding: 20px;
+    border-radius: 50px;
+}
