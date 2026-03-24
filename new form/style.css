@@ -1,0 +1,102 @@
+body{
+    background-color: rgb(193, 187, 187);
+    font-size: 20px;
+}
+h1{
+    text-align: center;
+    text-decoration: underline;
+    color:rgb(13, 68, 95);
+}
+.container{
+    margin-left:36%;
+    align-self: center;
+    background-color: rgb(214, 221, 225);
+    width:25%;
+    padding: 20px;
+    font-weight: bolder;
+    border-radius: 20px;
+}
+.container input{
+    margin-bottom:20px;
+    font-size: 20px;
+    border-radius: 8px;
+}
+textarea{
+    
+    border-radius: 8px;
+}
+.Reset{
+    font-size: 20px;
+    padding: 15px;
+    border:none;
+    border-radius: 12px;
+    color: black;
+    font-weight: bold;
+    background-color: rgb(255, 255, 255);
+}
+.Submit{
+     font-size: 20px;
+    padding: 15px;
+    border:none;
+    border-radius: 12px;
+    color: white;
+     font-weight: bold;
+    background-color: lightseagreen;
+}
+.tbl{
+    margin-left:20%;
+    margin-top:10px;
+}
+.tbl th{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: grey;
+    padding: 10px;
+}
+.data td{
+    padding: 10px;
+}
+.data:nth-child(odd){
+    background-color: lightgrey;
+}
+.data:nth-child(even){
+    background-color: rgb(238, 238, 238);
+}
+.btn{
+    background-color: lightseagreen;
+    border:none;
+    padding: 12px;
+    border-radius: 8px;
+}
+.btn a{
+    font-size:16px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+.btndlt{
+    background-color: rgb(226, 78, 78);
+    border:none;
+    padding:12px;
+    border-radius: 8px;
+}
+.btndlt a{
+    font-size:16px;
+    text-decoration:none;
+    color:white;
+    font-weight: bold;
+}
+.adduser{
+    margin-top:8%;
+    margin-left:20%;
+    background-color: rgb(34, 141, 136);
+    border:none;
+    padding:12px;
+    border-radius: 8px;
+}
+.adduser a{
+    font-size:16px;
+    text-decoration: none;
+    color:white;
+    font-weight: bold;
+}
